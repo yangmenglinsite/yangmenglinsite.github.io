@@ -2,7 +2,7 @@
 layout: page
 title: "Recruitment (EN)"
 permalink: /recruitment_en/
-subtitle: Update 2026-08-23
+subtitle: Update 2026-12-19
 nav: false
 nav_order: 2
 ---
@@ -87,15 +87,15 @@ nav_order: 2
 
 The Data Intelligence and Geometric AI Laboratory (DIGAI Lab) at HKUST(GZ) is actively seeking passionate students to join our cutting-edge AI research team. We offer opportunities for PhD studies and remote visiting research positions. Our research spans **representation learning, LLMs, geometric learning, and information retrieval**, with a focus on advancing geometric AI theory and its applications in network science and scientific discovery. We welcome students from diverse backgrounds and provide extensive research resources and international collaboration opportunities.
 
-Update: 2026-08-23
+Update: 2026-12-19
 
 ---
 
 ## 1. Primary Research Directions
 
-### Direction 1: Large Language Models (Fine-tuning, RAG, Memory, Reasoning)
+### Direction 1: Large Language Models (Fine-tuning, RAG, Memory, Reasoning, Agentic World Models)
 
-This research direction focuses on gaining deep insights into the fundamental mechanisms of large language models while enhancing their reasoning capabilities, representation quality, and multi-modal integration. Our goal is to build more efficient, interpretable, and controllable intelligent systems.
+We study how large language models represent knowledge and reason, and how agents use memory and world models to predict the outcomes of actions, make plans, and revise decisions based on feedback.
 
 **Core Research Areas:**
 
@@ -105,13 +105,13 @@ This research direction focuses on gaining deep insights into the fundamental me
 
 - **LLM Implicit Reasoning & Logic Enhancement**: Our research examines the implicit reasoning capabilities and logical thinking mechanisms of large models, developing reasoning enhancement methods based on Chain-of-Thought, tool learning, and program synthesis. We explore complex cognitive tasks including mathematical reasoning, causal inference, and commonsense reasoning to build intelligent systems capable of multi-step logical deduction and problem-solving.
 
-- **Multi-Modal Alignment & Fusion Learning**: We construct unified multi-modal representation spaces to achieve deep alignment and semantic fusion between different modalities such as text, images, audio, and video. Our research focuses on cross-modal attention mechanisms, inter-modal knowledge transfer, and unified encoder architectures to develop large-scale foundation models capable of understanding and generating multi-modal content.
-
 - **Reinforcement Learning Reasoning & Parameter-Efficient Fine-tuning (PEFT)**: We combine reinforcement learning with Reinforcement Learning from Human Feedback (RLHF) techniques to improve reasoning accuracy and alignment effectiveness of large models. We explore parameter-efficient fine-tuning methods including LoRA, adapter networks, and prompt tuning to achieve rapid domain adaptation and task customization under limited computational resources while balancing model performance and computational efficiency.
 
-- **LLM Memory Mechanisms**: We investigate the long-term and working memory mechanisms of large models, exploring external memory augmentation, context compression, and retrieval-based memory techniques to improve model performance in long-text understanding, multi-turn dialogue, and continual learning scenarios.
+- **Agent Memory**: We study how agents select, store, retrieve, and update information across interactions. We explore how working memory and long-term memory work together so agents can apply past experience to new tasks and correct outdated information.
 
-We welcome students and researchers interested in deep learning theory, natural language processing, computer vision, reinforcement learning, explainable AI, multi-modal learning, and related mathematical foundations and algorithmic optimization techniques to join our team.
+- **Agentic World Models**: We study how agents learn the dynamics of their environment through interaction, predict the outcomes of different actions before acting, compare alternatives, and use feedback to refine predictions and revise plans.
+
+We welcome students and researchers interested in deep learning theory, natural language processing, computer vision, reinforcement learning, explainable AI, agent learning, and related mathematical foundations and algorithmic optimization techniques to join our team.
 
 ---
 

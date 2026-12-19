@@ -20,13 +20,13 @@ social: true # includes social icons at the bottom of the page
 
 ## About
 
-**Background**. I am currently an Assistant Professor and Principal Investigator (PI) of DIGAI Lab in the Thrust of Artificial Intelligence at [Hong Kong University of Science and Technology (Guangzhou), HKUST(GZ)](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YANG-Menglin/menglinyang). I am also affiliated with The Hong Kong University of Science and Technology (HKUST). Before that,  I was a postdoctoral researcher at [Yale University](https://graph-and-geometric-learning.github.io/) and obtained my Ph.D. from [The Chinese University of Hong Kong](https://misc-lab.cse.cuhk.edu.hk/).  I am fortunate to have been selected as a recipient of the National-Level Young Scholars Program. 
+**Background**. I am currently an Assistant Professor and Principal Investigator (PI) of [DIGAI Lab](https://digailab.github.io/#projects) in the Thrust of Artificial Intelligence at [Hong Kong University of Science and Technology (Guangzhou), HKUST(GZ)](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YANG-Menglin/menglinyang). I am also affiliated with The Hong Kong University of Science and Technology (HKUST). Before that,  I was a postdoctoral researcher at [Yale University](https://graph-and-geometric-learning.github.io/) and obtained my Ph.D. from [The Chinese University of Hong Kong](https://misc-lab.cse.cuhk.edu.hk/).  I am fortunate to have been selected as a recipient of the National-Level Young Scholars Program.
 
 Information about PhD student recruitment can be found on pages in [Chinese Version](./recruitment/), or [English Version](./recruitment_en/).
 
 Recently, we have been working on **data-centric AI and geometric learning for AI (DIGAI)**, including the following topics:
 
-- **LLM and Agent.** LLMs(Pretraining, CPT), PEFT, RAG, agents, reasoning, memory, multimodal learning, and non-Euclidean foundation models.
+- **LLM and Agent.** Transformers, Agentic RAG, Latent Reasoning, Agent Skill and Personal Agent, Agentic World Models.
 - **Information Retrieval, Recommender Systems, and Personalization.** Recommender systems, personalization, knowledge graphs, data mining, and network sciences.
 - **Hyperbolic and Riemannian Geometric Representation Learning.** Hyperbolic representation learning, differential geometry, hierarchical modeling, and AI for science.
 {: .research-summary-list}
@@ -35,6 +35,14 @@ Recently, we have been working on **data-centric AI and geometric learning for A
   <section class="research-direction">
     <h3>LLM and Agent</h3>
     <ol class="research-paper-list">
+      <li>
+        <span class="research-paper-venue">arXiv 2026</span>
+        <span class="research-paper-title"><a href="https://arxiv.org/abs/2612.03811">Agent Workflows: Architecture, Frameworks, and Optimization (Survey)</a></span>
+      </li>
+      <li>
+        <span class="research-paper-venue">AAAI 2027</span>
+        <span class="research-paper-title"><a href="https://yangmenglinsite.github.io/">Step-Level Hyperbolic Preference Optimization for Large Language Models</a></span>
+      </li>
       <li>
         <span class="research-paper-venue">ICML 2026</span>
         <span class="research-paper-title"><a href="https://arxiv.org/abs/2605.00529">Tree-RAG: Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation (RAG for LLM)</a></span>
@@ -54,6 +62,14 @@ Recently, we have been working on **data-centric AI and geometric learning for A
     <h3>Information Retrieval, Recommender Systems, and Personalization</h3>
     <ol class="research-paper-list">
       <li>
+        <span class="research-paper-venue">ICLR 2027</span>
+        <span class="research-paper-title"><a href="https://openreview.net/forum?id=G0hugVUUm9">Making Depth Matter: Complementary Representation Learning for Deep Recommender Systems</a></span>
+      </li>
+      <li>
+        <span class="research-paper-venue">AAAI 2027</span>
+        <span class="research-paper-title"><a href="https://arxiv.org/abs/2612.04890">RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation</a></span>
+      </li>
+      <li>
         <span class="research-paper-venue">KDD 2026</span>
         <span class="research-paper-title"><a href="https://arxiv.org/abs/2605.23191">Expand More, Shrink Less: Shaping Effective-Rank Dynamics for Dense Scaling in Recommendation</a> <span class="research-paper-note">(Oral)</span></span>
       </li>
@@ -72,6 +88,14 @@ Recently, we have been working on **data-centric AI and geometric learning for A
     <h3>Hyperbolic and Riemannian Geometric Representation Learning</h3>
     <ol class="research-paper-list">
       <li>
+        <span class="research-paper-venue">NeurIPS 2026</span>
+        <span class="research-paper-title"><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/148771">Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling</a></span>
+      </li>
+      <li>
+        <span class="research-paper-venue">ICLR 2027</span>
+        <span class="research-paper-title"><a href="https://openreview.net/forum?id=mEClfxTXs7">Lorentz Busemann Language Models for Efficient Hyperbolic Language Modeling</a></span>
+      </li>
+      <li>
         <span class="research-paper-venue">ICML 2026</span>
         <span class="research-paper-title"><a href="https://openreview.net/forum?id=xEsJW4xqQC">FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space</a> <span class="research-paper-note">(Oral)</span></span>
       </li>
@@ -87,7 +111,7 @@ Recently, we have been working on **data-centric AI and geometric learning for A
   </section>
 </div>
 
-Update: 2026-08-23
+Update: 2026-12-19
 
 <p class="redbird-highlight">🔥 对以上方向感兴趣的本科生，已录取为RBM/Msc的同学或者打算申请博士的同学，欢迎联系，讨论以上方向的相关研究。预计在2027至2028年招收4-5名博士生（WeChat: mlyang2026 or email：menglinyang[at]hkust-gz.edu.cn）。
 <br>
